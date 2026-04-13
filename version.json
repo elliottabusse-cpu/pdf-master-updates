@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "notes": "PDF→Excel : tableau unique, couleurs et hauteurs de cellules adaptatives au contenu. Excel→PDF : mise en page préservée. Images→WebP : PNG transparents supportés. Messages d'erreur clairs en français.",
-  "download_url": "https://github.com/elliottabusse-cpu/pdf-master-updates/releases/download/v1.2.0/PDF.Master.pkg"
+  "download_url": "https://github.com/elliottabusse-cpu/pdf-master-updates/releases/download/v1.2.1/PDF.Master.pkg"
 }
